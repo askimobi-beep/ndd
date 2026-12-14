@@ -349,7 +349,7 @@ export default function ReservationManagementPage() {
                         <div>
                           <p className="text-base font-semibold text-slate-900">
                             {record.firstName} {record.lastName}
-                            <span className="ml-2 rounded-md bg-emerald-500 px-1.5 py-0.5 text-[10px] text-white">LHR</span>
+                            <span className="ml-2 rounded-md bg-emerald-500 px-1.5 py-0.5 text-[10px] text-white">PA</span>
                           </p>
                           <p className="text-xs text-slate-600">ID: {memberIdByUserId[record._id] || formatMemberId(1)}</p>
                           <p className="text-xs text-slate-600">

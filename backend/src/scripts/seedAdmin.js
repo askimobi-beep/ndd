@@ -36,7 +36,7 @@ async function seedAdmin() {
     password: process.env.ADMIN_PASSWORD || "Admin@123456",
     role: "ADMIN",
     phone: process.env.ADMIN_PHONE || "",
-    office: process.env.ADMIN_OFFICE || "Lahore Office (LHR)",
+    office: process.env.ADMIN_OFFICE || "Jenkintown, PA 19046",
     isActive: true,
   });
 

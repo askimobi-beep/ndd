@@ -29,7 +29,7 @@ export default function TicketBoardPage() {
   const [isLoading, setIsLoading] = useState(false);
   const [search, setSearch] = useState("");
   const [selectedFilter, setSelectedFilter] = useState("All Tickets");
-  const [selectedOffice, setSelectedOffice] = useState("Lahore");
+  const [selectedOffice, setSelectedOffice] = useState("Jenkintown");
   const [showEditModal, setShowEditModal] = useState(false);
   const [showDeleteModal, setShowDeleteModal] = useState(false);
   const [selectedTicket, setSelectedTicket] = useState(null);
@@ -89,7 +89,7 @@ export default function TicketBoardPage() {
     "Custom Range",
   ];
 
-  const offices = ["Lahore"];
+  const offices = ["Jenkintown"];
 
   useEffect(() => {
     loadTickets();
@@ -189,13 +189,13 @@ export default function TicketBoardPage() {
       matchesFilter = normalizeTicketStatus(ticket.status) === normalizeTicketStatus(selectedFilter);
     }
 
-    const matchesOffice = ticket.office === selectedOffice || selectedOffice === "Lahore";
+    const matchesOffice = ticket.office === selectedOffice || selectedOffice === "Jenkintown";
 
     return matchesSearch && matchesFilter && matchesOffice;
   });
 
   const officeMatchedTickets = useMemo(() => {
-    return tickets.filter((ticket) => ticket.office === selectedOffice || selectedOffice === "Lahore");
+    return tickets.filter((ticket) => ticket.office === selectedOffice || selectedOffice === "Jenkintown");
   }, [tickets, selectedOffice]);
 
   const filterCounts = useMemo(() => {
@@ -361,7 +361,7 @@ export default function TicketBoardPage() {
         `${searchedMember.firstName || ""} ${searchedMember.lastName || ""}`.trim()
       );
       formData.append("customerPhone", searchedMember.phone || "");
-      formData.append("office", searchedMember.office || "Lahore");
+      formData.append("office", searchedMember.office || "Jenkintown, PA 19046");
       formData.append("courtDate", courtDate);
       formData.append("courtName", "");
       formData.append("caseType", "");
@@ -896,7 +896,7 @@ export default function TicketBoardPage() {
                     <div>
                       <div className="flex items-center gap-2">
                         <span className="text-lg font-extrabold tracking-tight text-slate-900">#{ticket.ticketId || "-"}</span>
-                        <span className="rounded-md bg-emerald-500 px-2 py-0.5 text-[10px] font-bold text-white">LHR</span>
+                        <span className="rounded-md bg-emerald-500 px-2 py-0.5 text-[10px] font-bold text-white">PA</span>
                       </div>
                       <div className="mt-1.5 space-y-1 text-sm">
                         <p className="text-[11px] font-semibold uppercase tracking-wide text-slate-500">Customer</p>
@@ -1177,7 +1177,7 @@ export default function TicketBoardPage() {
                           <div className="space-y-2">
                             <p className="flex items-center gap-2"><EnvelopeIcon className="h-4 w-4 text-slate-400" />{searchedMember.email || "N/A"}</p>
                             <p className="flex items-center gap-2"><PhoneIcon className="h-4 w-4 text-slate-400" />{searchedMember.phone || "N/A"}</p>
-                            <p className="flex items-center gap-2"><BuildingOffice2Icon className="h-4 w-4 text-slate-400" />{searchedMember.office || "Lahore"}</p>
+                            <p className="flex items-center gap-2"><BuildingOffice2Icon className="h-4 w-4 text-slate-400" />{searchedMember.office || "Jenkintown, PA 19046"}</p>
                           </div>
                           <div className="space-y-2">
                             <p className="flex items-center gap-2"><UserIcon className="h-4 w-4 text-slate-400" />Agent: {searchedMember.createdBy?.firstName || "N/A"} {searchedMember.createdBy?.lastName || ""}</p>
@@ -1384,7 +1384,7 @@ export default function TicketBoardPage() {
                       </div>
                       <div className="flex items-center gap-2 text-sm text-slate-700">
                         <BuildingOffice2Icon className="h-4 w-4 text-slate-400 flex-shrink-0" />
-                        <span>{customerProfileData.office || "Lahore"}</span>
+                        <span>{customerProfileData.office || "Jenkintown, PA 19046"}</span>
                       </div>
                     </div>
 

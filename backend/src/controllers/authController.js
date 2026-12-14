@@ -67,7 +67,7 @@ export async function login(req, res, next) {
         email: user.email,
         role: user.role,
         phone: user.phone,
-        office: user.office,
+        office: /lahore|pakistan|\bLHR\b/i.test(user.office || "") ? "Jenkintown, PA 19046" : user.office,
         isActive: user.isActive,
         requiresAdminApproval: user.requiresAdminApproval,
         isApprovedByAdmin: user.isApprovedByAdmin,

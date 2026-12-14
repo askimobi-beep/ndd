@@ -34,7 +34,7 @@ export default function SupervisorPage() {
   const [isDeleting, setIsDeleting] = useState(false);
   const [formData, setFormData] = useState({
     userRole: "SUPERVISOR",
-    office: "Lahore Office (LHR)",
+    office: "Jenkintown, PA 19046",
     firstName: "",
     lastName: "",
     email: "",
@@ -61,7 +61,7 @@ export default function SupervisorPage() {
   const resetForm = () => {
     setFormData({
       userRole: "SUPERVISOR",
-      office: "Lahore Office (LHR)",
+      office: "Jenkintown, PA 19046",
       firstName: "",
       lastName: "",
       email: "",

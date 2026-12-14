@@ -97,7 +97,7 @@ export default function MemberPage({ initialQuickFilter = "ALL" }) {
   const [courtDateFilter, setCourtDateFilter] = useState(false);
   const [allTickets, setAllTickets] = useState([]);
   const [formData, setFormData] = useState({
-    office: "Lahore Office (LHR)",
+    office: "Jenkintown, PA 19046",
     firstName: "",
     lastName: "",
     email: "",
@@ -355,7 +355,7 @@ export default function MemberPage({ initialQuickFilter = "ALL" }) {
 
   const resetForm = () => {
     setFormData({
-      office: "Lahore Office (LHR)",
+      office: "Jenkintown, PA 19046",
       firstName: "",
       lastName: "",
       email: "",

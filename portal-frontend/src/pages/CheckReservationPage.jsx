@@ -143,7 +143,7 @@ export default function CheckReservationPage() {
                       <h4 className="text-sm font-bold text-slate-900">{member.firstName} {member.lastName}</h4>
                       <div className="flex items-center gap-2 mt-2">
                         <span className="inline-block px-2 py-0.5 rounded-full bg-emerald-100 text-emerald-700 text-[10px] font-semibold">
-                          LHR
+                          PA
                         </span>
                         <span className="text-xs text-slate-600">Joined Mar 2026</span>
                       </div>
@@ -174,7 +174,7 @@ export default function CheckReservationPage() {
                       </div>
                       <div className="rounded-lg bg-purple-50 p-3 border border-purple-200">
                         <p className="text-xs font-medium text-purple-600 uppercase tracking-[0.08em] mb-1">Office Location</p>
-                        <p className="text-sm font-bold text-purple-900">{member.office || "Lahore Office"}</p>
+                        <p className="text-sm font-bold text-purple-900">{member.office || "Jenkintown, PA 19046"}</p>
                       </div>
                     </div>
                   </div>

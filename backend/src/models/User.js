@@ -28,7 +28,7 @@ const userSchema = new mongoose.Schema(
     },
     office: {
       type: String,
-      default: "Lahore Office (LHR)",
+      default: "Jenkintown, PA 19046",
       trim: true,
     },
     licenseNo: {
@@ -228,6 +228,9 @@ const userSchema = new mongoose.Schema(
         delete returnedObject.password;
         delete returnedObject.resetPasswordToken;
         delete returnedObject.resetPasswordExpire;
+        if (/lahore|pakistan|\bLHR\b/i.test(returnedObject.office || "")) {
+          returnedObject.office = "Jenkintown, PA 19046";
+        }
         return returnedObject;
       },
     },

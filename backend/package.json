@@ -9,6 +9,7 @@
     "start": "node src/server.js",
     "seed:admin": "node src/scripts/seedAdmin.js",
     "migrate:ticket-ids": "node src/scripts/migrateTicketIds.js",
+    "migrate:office": "node src/scripts/migrateOffice.js",
     "cleanup:tickets": "node src/scripts/cleanupTicketIndexes.js"
   },
   "keywords": [],

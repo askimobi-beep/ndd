@@ -37,7 +37,7 @@ export default function TicketCheckerPage() {
   const [isDeleting, setIsDeleting] = useState(false);
   const [formData, setFormData] = useState({
     userRole: "TICKET CHECKER",
-    office: "Lahore Office (LHR) Auto-assigned",
+    office: "Jenkintown, PA 19046 Auto-assigned",
     firstName: "",
     lastName: "",
     email: "",
@@ -65,7 +65,7 @@ export default function TicketCheckerPage() {
   const resetForm = () => {
     setFormData({
       userRole: "TICKET CHECKER",
-      office: "Lahore Office (LHR) Auto-assigned",
+      office: "Jenkintown, PA 19046 Auto-assigned",
       firstName: "",
       lastName: "",
       email: "",
